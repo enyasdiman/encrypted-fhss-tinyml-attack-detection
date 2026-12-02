@@ -92,3 +92,11 @@ Deneysel verilerin dışa aktarılıp analiz edilebilmesi ve yapay zeka modeller
 | **24** | [`24_IHA_Test_Videosu_1.mp4`](./24_IHA_Test_Videosu_1.mp4) | İHA tespiti test videosu 1 (Farklı açı ve sahnede İHA uçuşu) |
 | **25** | [`25_IHA_Egitim_ve_Dogrulama_Videosu_2.webm`](./25_IHA_Egitim_ve_Dogrulama_Videosu_2.webm) | İHA tespiti eğitim ve doğrulama videosu 2 (Quadcopter uçuşu) |
 | **26** | [`26_YOLO26n_IHA_Tespit_ve_Takip_Rehberi.md`](./26_YOLO26n_IHA_Tespit_ve_Takip_Rehberi.md) | YOLO26n İHA tespit ve ByteTrack yörünge takip sistemi mimarisi ve kullanım rehberi |
+
+---
+
+## Lisans, Üçüncü Parti Bileşenler ve Yasal Uyarı
+
+* **Yazılım ve Model Lisansı (`AGPL-3.0`):** Bu depo, **Ultralytics YOLO (`AGPL-3.0`)** tabanlı İHA tespit/takip modülünü (`22`–`26`) ve Arduino `RF24` (`GPL-2.0+`) haberleşme kütüphanesi arayüzlerini içerdiğinden açık kaynak uyumluluğu gereği **[GNU Affero General Public License v3.0 (AGPL-3.0)](LICENSE)** (`Copyright (c) 2026 Eda Nur Yasdıman`) altında lisanslanmıştır.
+* **Medya ve Veri Dosyaları:** Test ve doğrulama videoları (`24`, `25`) yalnızca ticari olmayan akademik algoritma doğrulaması ve eğitim değerlendirmesi amacıyla kullanılmıştır.
+* **RF ve Ağ Güvenliği Sorumluluk Reddi:** Frekans atlamalı (FHSS) RF modülleri (2.4 GHz ISM bandı) ile IEEE 802.11 Promiscuous Sniffer / UDP paket düşürme simülatörü **yalnızca izole laboratuvar test ağlarında siber-fiziksel saldırı tespiti araştırması** içindir; yetkisiz ağlarda veya lisanssız bant dışı frekanslarda kullanılamaz.
